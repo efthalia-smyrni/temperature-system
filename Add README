@@ -1,0 +1,15 @@
+# Temperature System (C++)
+
+A simple C++ project implementing a Temperature class.
+
+## Features
+- Supports Celsius, Fahreheit, Kelvin
+- Temperature conversion
+- Comparison between temperatures
+- Difference calculation
+
+## Concepts
+- Object-Oriented Programming (OOP)
+- Encapsulating
+- Constructors
+- Functions and methods
